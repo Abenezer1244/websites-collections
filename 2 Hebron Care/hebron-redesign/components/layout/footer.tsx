@@ -81,7 +81,7 @@ export function Footer() {
       <div className="border-t border-white/8">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-5 flex flex-col sm:flex-row justify-between items-center gap-3">
           <p className="text-[11px] text-white/25 tracking-wide">
-            &copy; {new Date().getFullYear()} Hebron Care Adult Family Home LLC #2
+            &copy; {new Date().getFullYear()} Hebron Care Adult Family Home LLC #2 · <a href="https://aielevatedigitals.com" rel="noopener" style={{ color: "inherit" }}>Website by Elevate Digitals</a>
           </p>
           <div className="flex gap-5 text-[11px] text-white/25">
             <Link href="/privacy-policy" className="hover:text-white/50 transition-colors">
